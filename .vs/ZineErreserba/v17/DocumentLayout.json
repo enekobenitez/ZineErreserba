@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eneko\\OneDrive\\Escritorio\\ZineErreserba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F7D2C-2F74-47F1-9E7D-45F0296D6044}|ZineErreserba\\ZineErreserba.csproj|c:\\users\\eneko\\onedrive\\escritorio\\zineerreserba\\zineerreserba\\datubasea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7F7D2C-2F74-47F1-9E7D-45F0296D6044}|ZineErreserba\\ZineErreserba.csproj|solutionrelative:zineerreserba\\datubasea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F7D2C-2F74-47F1-9E7D-45F0296D6044}|ZineErreserba\\ZineErreserba.csproj|c:\\users\\eneko\\onedrive\\escritorio\\zineerreserba\\zineerreserba\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7F7D2C-2F74-47F1-9E7D-45F0296D6044}|ZineErreserba\\ZineErreserba.csproj|solutionrelative:zineerreserba\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 169,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatuBasea.cs",
+              "DocumentMoniker": "C:\\Users\\eneko\\OneDrive\\Escritorio\\ZineErreserba\\ZineErreserba\\DatuBasea.cs",
+              "RelativeDocumentMoniker": "ZineErreserba\\DatuBasea.cs",
+              "ToolTip": "C:\\Users\\eneko\\OneDrive\\Escritorio\\ZineErreserba\\ZineErreserba\\DatuBasea.cs",
+              "RelativeToolTip": "ZineErreserba\\DatuBasea.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T11:18:39.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\eneko\\OneDrive\\Escritorio\\ZineErreserba\\ZineErreserba\\Program.cs",
+              "RelativeDocumentMoniker": "ZineErreserba\\Program.cs",
+              "ToolTip": "C:\\Users\\eneko\\OneDrive\\Escritorio\\ZineErreserba\\ZineErreserba\\Program.cs",
+              "RelativeToolTip": "ZineErreserba\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:19:01.242Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 169,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[2026-04-28 09:43:13] ERRESERBA | Pelikula=Pulp Fiction, izena=Gabi, kopurua=1 | Erabiltzailea: Gabi
+[2026-04-28 10:19:44] ALDATU | Pelikula eguneratuta: Id=15, izenburua=Pulp Fiction, eserlekuak=75 | Erabiltzailea: loginik gabe
+[2026-04-28 10:19:58] BERRESKURATU | Pelikula berreskuratuta: Id=15 | Erabiltzailea: loginik gabe
+[2026-04-28 10:27:05] SORTU | Pelikula sortuta: Pulp Fiction, eserlekuak: 75 | Erabiltzailea: loginik gabe
+[2026-04-28 10:27:24] EZABAKETA FISIKOA | Pelikula fisikoki ezabatuta: Id=21 | Erabiltzailea: loginik gabe
+[2026-04-29 09:10:00] EZABAKETA LOGIKOA | Pelikula logikoki ezabatuta: Id=16 | Erabiltzailea: loginik gabe
+[2026-04-29 09:10:21] BERRESKURATU | Pelikula berreskuratuta: Id=16 | Erabiltzailea: loginik gabe

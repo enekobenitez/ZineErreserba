@@ -1,0 +1,2 @@
+C:\Users\eneko\Documents\Codex\2026-04-28\necesito-hacer-esta-aplicacion-en-visual\ZineErreserba\ZineErreserba\obj\Debug\ZineErreserba.csproj.AssemblyReference.cache
+C:\Users\eneko\Documents\Codex\2026-04-28\necesito-hacer-esta-aplicacion-en-visual\ZineErreserba\ZineErreserba\obj\Debug\ZineErreserba.csproj.CoreCompileInputs.cache

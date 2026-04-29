@@ -1,0 +1,4 @@
+[2026-04-29 09:20:38] EZABAKETA LOGIKOA | Pelikula logikoki ezabatuta: Id=14
+[2026-04-29 09:20:42] BERRESKURATU | Pelikula berreskuratuta: Id=14
+[2026-04-29 09:20:53] ERRESERBA | Pelikula=7 vírgenes, izena=Eneko, kopurua=2
+[2026-04-29 09:21:47] ERRESERBA | Pelikula=7 vírgenes, izena=Eneko, kopurua=1

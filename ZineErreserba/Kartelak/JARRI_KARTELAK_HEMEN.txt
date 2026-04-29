@@ -1,0 +1,14 @@
+Karpeta honetan daude aplikazioak erabiliko dituen pelikulen kartelak.
+
+Fitxategi izenak:
+
+sinners.jpg
+gladiator.png
+interstellar.jpg
+7-virgenes.jpg
+pulp-fiction.jpg
+forrest-gump.jpg
+titanic.png
+jurassic-park.jpg
+avatar.jpg
+the-lord-of-the-rings-the-fellowship-of-the-ring.jpg
